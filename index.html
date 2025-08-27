@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Курси про Стейблкоіни</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --neon: #39ff14;
+      --neon-soft: rgba(57,255,20,0.35);
+      --bg: #0a0a0a;
+      --card: #121212;
+      --text: #fff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+      border-bottom: 2px solid var(--neon);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--neon);
+      text-shadow: 0 0 10px var(--neon-soft);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.8;
+      margin-top: 10px;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+      text-align: center;
+      background: radial-gradient(circle at center, rgba(0,0,0,0.7) 0%, transparent 60%), url('https://images.unsplash.com/photo-1600882322550-0c30b53c4b9b') no-repeat center/cover;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.9) 100%);
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      color: var(--neon);
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      color: #ccc;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin: 60px 0;
+      padding: 0 20px;
+    }
+
+    .course-card {
+      background: var(--card);
+      border: 2px solid var(--neon);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      box-shadow: 0 0 15px var(--neon-soft);
+    }
+
+    .course-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px var(--neon);
+    }
+
+    .course-header {
+      background: linear-gradient(135deg, #1e1e1e, #2a2a2a);
+      padding: 20px;
+      position: relative;
+    }
+
+    .course-header::before {
+      content: " ";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: radial-gradient(circle at center, var(--neon) 0%, transparent 70%);
+      opacity: 0.1;
+      pointer-events: none;
+    }
+
+    .course-title {
+      font-size: 1.2rem;
+      color: var(--neon);
+      margin-bottom: 10px;
+    }
+
+    .course-description {
+      padding: 20px;
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+
+    .course-footer {
+      padding: 15px;
+      background: #1a1a1a;
+      text-align: center;
+    }
+
+    .course-footer a {
+      color: var(--neon);
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .course-footer a:hover {
+      color: #fff;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin: 60px 0;
+      padding: 0 20px;
+    }
+
+    .feature {
+      text-align: center;
+      max-width: 300px;
+    }
+
+    .feature h3 {
+      color: var(--neon);
+      margin-bottom: 15px;
+    }
+
+    .feature p {
+      color: #ccc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.9rem;
+      color: #666;
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Курси про Стейблкоіни</h1>
+    <p>Вивчіть мистецтво стабільних монет від основ до професійного рівня</p>
+  </header>
+
+  <section class="hero">
+    <h2>Вивчіть стейблкоіни з експертами</h2>
+    <p>Практичні курси для початківців та професіоналів. Отримайте знання про стейблкоіни, їх типи, механізми та реальне застосування.</p>
+  </section>
+
+  <section class="courses">
+    <div class="course-card">
+      <div class="course-header">
+        <div class="course-title">Основи Стейблкоінів</div>
+      </div>
+      <div class="course-description">
+        <p>Вивчіть, що таке стейблкоіни, як вони працюють, та їх роль у криптосередовищі. Курс призначений для початківців.</p>
+      </div>
+      <div class="course-footer">
+        <a href="#">Почати курс</a>
+      </div>
+    </div>
+
+    <div class="course-card">
+      <div class="course-header">
+        <div class="course-title">Фіатні Стейблкоіни</div>
+      </div>
+      <div class="course-description">
+        <p>Глибокий аналіз стейблкоінів, заснованих на фіатних валютах. Вивчіть механізми підтримки стабільності та ризики.</p>
+      </div>
+      <div class="course-footer">
+        <a href="#">Почати курс</a>
+      </div>
+    </div>
+
+    <div class="course-card">
+      <div class="course-header">
+        <div class="course-title">Криптографічні Стейблкоіни</div>
+      </div>
+      <div class="course-description">
+        <p>Вивчіть стейблкоіни, засновані на криптовалютах. Дослідження механізмів колатералізації та ризиків.</p>
+      </div>
+      <div class="course-footer">
+        <a href="#">Почати курс</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <h3>Інтерактивні Лекції</h3>
+      <p>Відео-лекції з можливістю запитань та обговорень у реальному часі.</p>
+    </div>
+    <div class="feature">
+      <h3>Практичні Завдання</h3>
+      <p>Реальні проекти та вправи для закріплення знань.</p>
+    </div>
+    <div class="feature">
+      <h3>Сертифікати</h3>
+      <p>Отримуйте офіційні сертифікати після завершення курсів.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Курси про Стейблкоіни. Усі права захищені.</p>
+  </footer>
+</body>
+</html>
